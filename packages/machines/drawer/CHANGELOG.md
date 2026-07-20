@@ -1,5 +1,24 @@
 # @zag-js/drawer
 
+## 1.42.1
+
+### Patch Changes
+
+- [`53944e0`](https://github.com/chakra-ui/zag/commit/53944e02589f410f0d4540560b0cf0faa2843b04) Thanks
+  [@segunadebayo](https://github.com/segunadebayo)! - Compose `data-ownedby` values when merging props, match owners as
+  tokens in DOM queries, and expose `isOwnedBy` for membership checks.
+
+- Updated dependencies [[`53944e0`](https://github.com/chakra-ui/zag/commit/53944e02589f410f0d4540560b0cf0faa2843b04)]:
+  - @zag-js/core@1.42.1
+  - @zag-js/dom-query@1.42.1
+  - @zag-js/aria-hidden@1.42.1
+  - @zag-js/dismissable@1.42.1
+  - @zag-js/focus-trap@1.42.1
+  - @zag-js/remove-scroll@1.42.1
+  - @zag-js/anatomy@1.42.1
+  - @zag-js/types@1.42.1
+  - @zag-js/utils@1.42.1
+
 ## 1.42.0
 
 ### Patch Changes

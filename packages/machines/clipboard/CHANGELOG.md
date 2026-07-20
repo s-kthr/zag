@@ -1,5 +1,16 @@
 # @zag-js/clipboard
 
+## 1.42.1
+
+### Patch Changes
+
+- Updated dependencies [[`53944e0`](https://github.com/chakra-ui/zag/commit/53944e02589f410f0d4540560b0cf0faa2843b04)]:
+  - @zag-js/core@1.42.1
+  - @zag-js/dom-query@1.42.1
+  - @zag-js/anatomy@1.42.1
+  - @zag-js/types@1.42.1
+  - @zag-js/utils@1.42.1
+
 ## 1.42.0
 
 ### Patch Changes

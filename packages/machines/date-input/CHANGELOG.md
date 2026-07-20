@@ -1,5 +1,22 @@
 # @zag-js/date-input
 
+## 1.42.1
+
+### Patch Changes
+
+- [`2bf453c`](https://github.com/chakra-ui/zag/commit/2bf453c418e2bb03597d23ffce9f632c584e85b8) Thanks
+  [@segunadebayo](https://github.com/segunadebayo)! - Fix segment text lagging behind in-progress edits when typing over
+  a committed date.
+
+- Updated dependencies [[`53944e0`](https://github.com/chakra-ui/zag/commit/53944e02589f410f0d4540560b0cf0faa2843b04)]:
+  - @zag-js/core@1.42.1
+  - @zag-js/dom-query@1.42.1
+  - @zag-js/anatomy@1.42.1
+  - @zag-js/types@1.42.1
+  - @zag-js/utils@1.42.1
+  - @zag-js/date-utils@1.42.1
+  - @zag-js/live-region@1.42.1
+
 ## 1.42.0
 
 ### Patch Changes
